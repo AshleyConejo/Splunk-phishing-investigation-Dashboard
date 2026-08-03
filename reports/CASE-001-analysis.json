@@ -1,0 +1,84 @@
+{
+  "case": {
+    "event_time": "2026-08-01T00:59:56.984933Z",
+    "case_id": "CASE-001",
+    "event_type": "phishing_investigation",
+    "email_file": "CASE-001-original.eml",
+    "email_sha256": "aba5ae2024b896b22364e54f7a8b7dfab23c67be6d706a22cf60f60adb79741c",
+    "sender": "security@micros0ft-support.example",
+    "sender_domain": "micros0ft-support.example",
+    "reply_to": "account-review@outlook-security.example",
+    "reply_to_domain": "outlook-security.example",
+    "return_path": "bounce@randommailer.example",
+    "return_path_domain": "randommailer.example",
+    "subject": "URGENT: Your Microsoft account will be disabled",
+    "message_id": "<20260730.201500.randommailer@example-mailer.example>",
+    "source_ips": [
+      "203.0.113.50"
+    ],
+    "spf_result": "fail",
+    "dkim_result": "none",
+    "dmarc_result": "fail",
+    "urls": [
+      "https://micros0ft-login.example/security-review"
+    ],
+    "defanged_urls": [
+      "hxxps://micros0ft-login[.]example/security-review"
+    ],
+    "domains": [
+      "micros0ft-login.example"
+    ],
+    "attachment_names": [
+      "Security_Update.html"
+    ],
+    "attachment_hashes": [
+      "35bfd45504925bddce3d1b61b56253b5ac7c375454782ad0cb2cd7f11b19d80e"
+    ],
+    "attachment_count": 1,
+    "recipient_count": 3,
+    "delivered_count": 2,
+    "quarantined_count": 1,
+    "reported_count": 1,
+    "user_clicked": false,
+    "credentials_entered": false,
+    "findings": [
+      "From and Reply-To domains do not match",
+      "From and Return-Path domains do not match",
+      "SPF result is fail",
+      "DKIM result is none",
+      "DMARC result is fail",
+      "Email contains one or more URLs",
+      "Email contains one or more attachments",
+      "Subject uses urgency or account-threat language"
+    ],
+    "indicator_count": 4,
+    "verdict": "malicious",
+    "severity": "low",
+    "confidence": "high",
+    "mitre_techniques": [
+      "T1566",
+      "T1566.001",
+      "T1566.002"
+    ]
+  },
+  "headers": {
+    "from": "Microsoft Security <security@micros0ft-support.example>",
+    "to": "Employee <employee@company.example>",
+    "date": "Sat, 01 Aug 2026 00:45:12 +0000",
+    "received": [
+      "from mail.randommailer.example (mail.randommailer.example [203.0.113.50]) by mx.company.example with ESMTP id LAB001; Thu, 30 Jul 2026 20:15:00 -0400"
+    ],
+    "authentication_results": [
+      "mx.company.example; spf=fail smtp.mailfrom=randommailer.example; dkim=none; dmarc=fail header.from=micros0ft-support.example"
+    ]
+  },
+  "attachments": [
+    {
+      "filename": "Security_Update.html",
+      "content_type": "text/html",
+      "size_bytes": 337,
+      "sha256": "35bfd45504925bddce3d1b61b56253b5ac7c375454782ad0cb2cd7f11b19d80e",
+      "saved_path": "C:\\SOC-Labs\\Phishing-Investigation\\extracted_attachments\\CASE-001\\Security_Update.html"
+    }
+  ]
+}

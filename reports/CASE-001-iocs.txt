@@ -1,0 +1,9 @@
+Case ID: CASE-001
+Email SHA-256: aba5ae2024b896b22364e54f7a8b7dfab23c67be6d706a22cf60f60adb79741c
+Sender: security@micros0ft-support.example
+Reply-To: account-review@outlook-security.example
+Return-Path: bounce@randommailer.example
+Source IPs: 203.0.113.50
+Domains: micros0ft-login[.]example
+URLs: hxxps://micros0ft-login[.]example/security-review
+Attachment: Security_Update.html | SHA-256: 35bfd45504925bddce3d1b61b56253b5ac7c375454782ad0cb2cd7f11b19d80e

@@ -1,0 +1,48 @@
+From: Microsoft Security <security@micros0ft-support.example>
+To: Employee <employee@company.example>
+Subject: URGENT: Your Microsoft account will be disabled
+Date: Sat, 01 Aug 2026 00:45:12 +0000
+Message-ID: <20260730.201500.randommailer@example-mailer.example>
+Reply-To: account-review@outlook-security.example
+Return-Path: <bounce@randommailer.example>
+Received: from mail.randommailer.example (mail.randommailer.example
+ [203.0.113.50]) by mx.company.example with ESMTP id LAB001; Thu, 30 Jul 2026
+ 20:15:00 -0400
+Authentication-Results: mx.company.example; spf=fail
+ smtp.mailfrom=randommailer.example; dkim=none; dmarc=fail
+ header.from=micros0ft-support.example
+X-Originating-IP: [203.0.113.50]
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1322459125358362100=="
+
+--===============1322459125358362100==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Dear user,
+
+We detected unusual activity associated with your Microsoft account.
+
+Your account will be disabled within 30 minutes unless you confirm
+your identity using the security review page below:
+
+https://micros0ft-login.example/security-review
+
+You may also open the attached Security Update file.
+
+Microsoft Account Protection Team
+
+--===============1322459125358362100==
+Content-Type: text/html
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Security_Update.html"
+MIME-Version: 1.0
+
+PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9ImVuIj4KPGhlYWQ+CiAgICA8bWV0YSBjaGFyc2V0
+PSJVVEYtOCI+CiAgICA8dGl0bGU+TWljcm9zb2Z0IFNlY3VyaXR5IFVwZGF0ZTwvdGl0bGU+Cjwv
+aGVhZD4KPGJvZHk+CiAgICA8aDE+QWNjb3VudCBTZWN1cml0eSBSZXZpZXc8L2gxPgogICAgPHA+
+WW91ciBhY2NvdW50IHJlcXVpcmVzIGltbWVkaWF0ZSB2ZXJpZmljYXRpb24uPC9wPgogICAgPGEg
+aHJlZj0iaHR0cHM6Ly9taWNyb3MwZnQtbG9naW4uZXhhbXBsZS9zZWN1cml0eS1yZXZpZXciPgog
+ICAgICAgIFZlcmlmeSB5b3VyIGFjY291bnQKICAgIDwvYT4KPC9ib2R5Pgo8L2h0bWw+Cg==
+
+--===============1322459125358362100==--

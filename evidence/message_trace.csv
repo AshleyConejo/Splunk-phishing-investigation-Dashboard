@@ -1,0 +1,4 @@
+﻿recipient,subject,message_id,delivery_status,user_action,user_clicked,credentials_entered
+employee@company.example,"URGENT: Your Microsoft account will be disabled","20260730.201500.randommailer@example-mailer.example",Delivered,Clicked,true,false
+employee2@company.example,"URGENT: Your Microsoft account will be disabled","20260730.201500.randommailer@example-mailer.example",Delivered,None,false,false
+employee3@company.example,"URGENT: Your Microsoft account will be disabled","20260730.201500.randommailer@example-mailer.example",Quarantined,None,false,false
