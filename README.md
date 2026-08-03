@@ -1,4 +1,6 @@
 # Splunk Phishing Investigation Lab
+<img width="1278" height="668" alt="phishing dashboard 1" src="https://github.com/user-attachments/assets/ccb02eb3-8700-4369-89da-89f83687ae7f" />
+<img width="1277" height="676" alt="phioshing dashboard 2" src="https://github.com/user-attachments/assets/cb248663-1b25-448d-a8f3-ca25b9a10c4e" />
 
 ## Project overview
 
